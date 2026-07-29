@@ -93,13 +93,7 @@ export default function Specimen() {
         {/* Primary Button */}
         <section>
           <h2 className="text-3xl font-800 mb-8">Buttons</h2>
-          <button
-            className="px-6 py-3 bg-primary text-primary-fg rounded font-600 hover:opacity-90 transition-opacity"
-            style={{
-              backgroundColor: "#C8102E",
-              color: "#FFFFFF",
-            }}
-          >
+          <button className="px-6 py-3 bg-primary text-primary-fg rounded font-600 hover:opacity-90 transition-opacity">
             Primary Button
           </button>
         </section>
