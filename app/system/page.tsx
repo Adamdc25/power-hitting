@@ -4,7 +4,9 @@ export const metadata: Metadata = {
   title: "Julian Wood Power Hitting — The Power Hitting System",
   description:
     "Cricket has never taught batsmen how to generate force. Baseball has done nothing else for a century. Julian Wood's power-hitting method, taught online.",
-  canonical: "https://julianwoodpowerhitting.com/system",
+  alternates: {
+    canonical: "https://julianwoodpowerhitting.com/system",
+  },
   openGraph: {
     url: "https://julianwoodpowerhitting.com/system",
     title: "Julian Wood Power Hitting — The Power Hitting System",
