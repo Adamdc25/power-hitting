@@ -1,4 +1,16 @@
 import type { Metadata } from "next";
+import { HeroSection } from "./sections/01-hero";
+import { TheProblemSection } from "./sections/02-the-problem";
+import { OriginSection } from "./sections/03-origin";
+import { ProofSection } from "./sections/04-proof";
+import { WhatsInsideSection } from "./sections/05-whats-inside";
+import { JulianIsInItSection } from "./sections/06-julian-is-in-it";
+import { MeasureItSection } from "./sections/07-measure-it";
+import { PriceSection } from "./sections/08-price";
+import { WhatThisIsNotSection } from "./sections/09-what-this-is-not";
+import { FAQSection } from "./sections/10-faq";
+import { FinalCTASection } from "./sections/11-final-cta";
+import { FooterSection } from "./sections/12-footer";
 
 export const metadata: Metadata = {
   title: "Julian Wood Power Hitting — The Power Hitting System",
@@ -31,37 +43,22 @@ export const metadata: Metadata = {
   },
 };
 
-const sections = [
-  { number: "01", title: "Hero" },
-  { number: "02", title: "The problem" },
-  { number: "03", title: "Origin" },
-  { number: "04", title: "Proof" },
-  { number: "05", title: "What's inside" },
-  { number: "06", title: "Julian is in it" },
-  { number: "07", title: "Measure it" },
-  { number: "08", title: "Price" },
-  { number: "09", title: "What this is not" },
-  { number: "10", title: "FAQ" },
-  { number: "11", title: "Final CTA" },
-  { number: "12", title: "Footer" },
-];
-
 export default function SystemPage() {
   return (
     <main className="bg-bg text-ink font-display">
       <div className="mx-auto max-w-[720px] px-4 py-16">
-        {sections.map((section) => (
-          <section
-            key={section.number}
-            className="mb-32 first:mt-0 last:mb-0 scroll-mt-16"
-          >
-            <div className="mb-6 text-sm font-mono text-muted">
-              {section.number}
-              <span className="ml-2">/</span>
-            </div>
-            <h2 className="text-3xl font-600">{section.title}</h2>
-          </section>
-        ))}
+        <HeroSection />
+        <TheProblemSection />
+        <OriginSection />
+        <ProofSection />
+        <WhatsInsideSection />
+        <JulianIsInItSection />
+        <MeasureItSection />
+        <PriceSection />
+        <WhatThisIsNotSection />
+        <FAQSection />
+        <FinalCTASection />
+        <FooterSection />
       </div>
     </main>
   );
