@@ -1,0 +1,11 @@
+export function HeroSection() {
+  return (
+    <section className="mb-32 first:mt-0 last:mb-0 scroll-mt-16">
+      <div className="mb-6 text-sm font-mono text-muted">
+        01
+        <span className="ml-2">/</span>
+      </div>
+      <h2 className="text-3xl font-600">Hero</h2>
+    </section>
+  );
+}
