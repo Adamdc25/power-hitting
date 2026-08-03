@@ -5,10 +5,10 @@ export function FinalCTASection() {
         11
         <span className="ml-2">/</span>
       </div>
-      <div className="bg-primary text-primary-fg rounded-lg px-8 py-16 text-center">
+      <div className="bg-bg rounded-lg px-8 py-16 text-center">
         <h2 className="text-3xl font-600 mb-4">Stop swinging harder.</h2>
         <p className="text-3xl font-600 mb-8">Start hitting further.</p>
-        <button className="inline-block bg-primary-fg text-primary font-600 px-6 py-3 rounded hover:opacity-90 transition-opacity">
+        <button className="inline-block bg-[#C8102E] text-white font-600 px-6 py-3 rounded hover:opacity-90 transition-opacity">
           GET PART ONE — R449
         </button>
       </div>
