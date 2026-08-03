@@ -1,12 +1,13 @@
+import { SectionWrapper } from "../section-wrapper";
+
 export function TheProblemSection() {
   return (
-    <section className="mb-32 first:mt-0 last:mb-0 scroll-mt-16">
-      <div className="mb-6 text-sm font-mono text-muted">
-        02
-        <span className="ml-2">/</span>
-      </div>
-      <h2 className="mb-6 text-3xl font-600">You were never taught the sequence.</h2>
-      <div className="space-y-4 text-base leading-relaxed">
+    <SectionWrapper
+      number={2}
+      eyebrow="02 / The problem"
+      title="You were never taught the sequence."
+    >
+      <div id="section-02" className="space-y-4 text-base leading-relaxed">
         <p>
           Cricket coaching has always been about the hands. Watch the ball. Keep your shape. Play straight. All of it useful, none of it about generating force.
         </p>
@@ -20,6 +21,6 @@ export function TheProblemSection() {
           You don't need to swing harder. You need to stop leaking.
         </p>
       </div>
-    </section>
+    </SectionWrapper>
   );
 }

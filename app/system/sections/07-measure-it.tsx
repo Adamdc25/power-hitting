@@ -1,19 +1,26 @@
+import { SectionWrapper } from "../section-wrapper";
+
 export function MeasureItSection() {
   return (
-    <section className="mb-32 first:mt-0 last:mb-0 scroll-mt-16">
-      <div className="mb-6 text-sm font-mono text-muted">
-        07
-        <span className="ml-2">/</span>
+    <SectionWrapper
+      number={7}
+      eyebrow="07 / Measure"
+      title="Put a number on it."
+    >
+      <div id="section-07" className="space-y-0 divide-y divide-line">
+        <div className="flex gap-6 py-6 first:pt-0 last:pb-0">
+          <div className="mono-label text-muted flex-shrink-0 w-12">01</div>
+          <p className="text-base leading-relaxed">
+            Get a bat-speed or distance reading before you start. Get one after. That's the point of the system — not a feeling, a number.
+          </p>
+        </div>
+        <div className="flex gap-6 py-6 first:pt-0 last:pb-0">
+          <div className="mono-label text-muted flex-shrink-0 w-12">02</div>
+          <p className="text-base leading-relaxed">
+            Log yours as you go and watch the line move.
+          </p>
+        </div>
       </div>
-      <h2 className="mb-6 text-3xl font-600">Put a number on it.</h2>
-      <div className="space-y-4 text-base leading-relaxed">
-        <p>
-          Get a bat-speed or distance reading before you start. Get one after. That's the point of the system — not a feeling, a number.
-        </p>
-        <p>
-          Log yours as you go and watch the line move.
-        </p>
-      </div>
-    </section>
+    </SectionWrapper>
   );
 }
