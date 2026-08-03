@@ -13,23 +13,23 @@ export function FooterSection() {
 
         <div className="mb-8 text-sm">
           <nav className="flex flex-wrap gap-4">
-            <a href="/terms" className="text-ink hover:text-primary transition-colors">
+            <a href="/terms" className="text-ink hover:underline transition-colors">
               Terms
             </a>
             <span className="text-muted">·</span>
-            <a href="/privacy" className="text-ink hover:text-primary transition-colors">
+            <a href="/privacy" className="text-ink hover:underline transition-colors">
               Privacy
             </a>
             <span className="text-muted">·</span>
-            <a href="/cookies" className="text-ink hover:text-primary transition-colors">
+            <a href="/cookies" className="text-ink hover:underline transition-colors">
               Cookies
             </a>
             <span className="text-muted">·</span>
-            <a href="/refunds" className="text-ink hover:text-primary transition-colors">
+            <a href="/refunds" className="text-ink hover:underline transition-colors">
               Refunds
             </a>
             <span className="text-muted">·</span>
-            <a href="/disclaimer" className="text-ink hover:text-primary transition-colors">
+            <a href="/disclaimer" className="text-ink hover:underline transition-colors">
               Disclaimer
             </a>
           </nav>
@@ -38,7 +38,7 @@ export function FooterSection() {
         <div className="text-sm">
           <a
             href="https://twitter.com/jwpowerhitting"
-            className="text-ink hover:text-primary transition-colors"
+            className="text-ink hover:underline transition-colors"
           >
             @jwpowerhitting
           </a>
