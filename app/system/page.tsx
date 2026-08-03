@@ -25,9 +25,10 @@ export const metadata: Metadata = {
     description:
       "Cricket has never taught batsmen how to generate force. Baseball has done nothing else for a century. Julian Wood's power-hitting method, taught online.",
     type: "website",
+    // TODO: Replace with real OG image when available
     images: [
       {
-        url: "https://via.placeholder.com/1200x630?text=Power+Hitting+System",
+        url: "/og-placeholder.png",
         width: 1200,
         height: 630,
         alt: "The Power Hitting System",

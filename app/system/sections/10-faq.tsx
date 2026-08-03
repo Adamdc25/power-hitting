@@ -43,7 +43,7 @@ export function FAQSection() {
             key={index}
             className="py-4 first:pt-0 last:pb-0 group cursor-pointer"
           >
-            <summary className="text-base font-500 leading-relaxed list-none cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 rounded px-2 -mx-2">
+            <summary className="text-base font-500 leading-relaxed list-none cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 rounded px-2 -mx-2">
               {faq.q}
             </summary>
             <div className="text-base leading-relaxed text-muted mt-3">
