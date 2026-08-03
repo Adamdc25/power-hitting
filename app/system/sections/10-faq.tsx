@@ -31,22 +31,23 @@ export function FAQSection() {
   ];
 
   return (
-    <section className="mb-32 first:mt-0 last:mb-0 scroll-mt-16">
-      <div className="mb-6 text-sm font-mono text-muted">
+    <section className="mb-20 md:mb-32 first:mt-0 last:mb-0 scroll-mt-16">
+      <div className="border-t border-line mb-6"></div>
+      <div className="mono-label text-muted mb-6">
         10
         <span className="ml-2">/</span>
       </div>
-      <h2 className="text-3xl font-600 mb-8">FAQ</h2>
+      <h2 className="mb-8">FAQ</h2>
       <div className="space-y-0 divide-y divide-line">
         {faqs.map((faq, index) => (
           <details
             key={index}
             className="py-4 first:pt-0 last:pb-0 group cursor-pointer"
           >
-            <summary className="text-base font-500 leading-relaxed list-none cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 rounded px-2 -mx-2">
+            <summary className="h3 list-none cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 rounded px-2 -mx-2">
               {faq.q}
             </summary>
-            <div className="text-base leading-relaxed text-muted mt-3">
+            <div className="body text-muted mt-3">
               {faq.a}
             </div>
           </details>
