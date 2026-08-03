@@ -11,6 +11,7 @@ import { WhatThisIsNotSection } from "./sections/09-what-this-is-not";
 import { FAQSection } from "./sections/10-faq";
 import { FinalCTASection } from "./sections/11-final-cta";
 import { FooterSection } from "./sections/12-footer";
+import { StickyNav } from "./sticky-nav";
 
 export const metadata: Metadata = {
   title: "Julian Wood Power Hitting — The Power Hitting System",
@@ -46,8 +47,9 @@ export const metadata: Metadata = {
 
 export default function SystemPage() {
   return (
-    <main className="bg-bg text-ink font-display">
-      <div className="mx-auto max-w-[720px] px-4 py-16">
+    <>
+      <StickyNav />
+      <main className="bg-bg text-ink font-display w-full">
         <HeroSection />
         <TheProblemSection />
         <OriginSection />
@@ -60,7 +62,7 @@ export default function SystemPage() {
         <FAQSection />
         <FinalCTASection />
         <FooterSection />
-      </div>
-    </main>
+      </main>
+    </>
   );
 }

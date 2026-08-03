@@ -1,3 +1,5 @@
+import { SectionWrapper } from "../section-wrapper";
+
 export function FAQSection() {
   const faqs = [
     {
@@ -31,13 +33,12 @@ export function FAQSection() {
   ];
 
   return (
-    <section className="mb-32 first:mt-0 last:mb-0 scroll-mt-16">
-      <div className="mb-6 text-sm font-mono text-muted">
-        10
-        <span className="ml-2">/</span>
-      </div>
-      <h2 className="text-3xl font-600 mb-8">FAQ</h2>
-      <div className="space-y-0 divide-y divide-line">
+    <SectionWrapper
+      number={10}
+      eyebrow="10 / Questions"
+      title="FAQ"
+    >
+      <div id="section-10" className="space-y-0 divide-y divide-line">
         {faqs.map((faq, index) => (
           <details
             key={index}
@@ -52,6 +53,6 @@ export function FAQSection() {
           </details>
         ))}
       </div>
-    </section>
+    </SectionWrapper>
   );
 }
