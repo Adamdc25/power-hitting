@@ -5,7 +5,15 @@ export function JulianIsInItSection() {
         06
         <span className="ml-2">/</span>
       </div>
-      <h2 className="text-3xl font-600">Julian is in it</h2>
+      <h2 className="mb-6 text-3xl font-600">He teaches it himself.</h2>
+      <div className="space-y-4 text-base leading-relaxed">
+        <p>
+          A welcome from Julian. Every module taught by Julian. Written notes in his own words. Check-ins as you work through the sequence.
+        </p>
+        <p>
+          Not a course about his method. His method, taught by him.
+        </p>
+      </div>
     </section>
   );
 }
