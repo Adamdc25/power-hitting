@@ -1,9 +1,9 @@
-export function FinalCTASection() {
+export function FinalCtaSection() {
   return (
     <section className="mb-20 md:mb-32 first:mt-0 last:mb-0 scroll-mt-16">
       <div className="border-t border-line mb-6"></div>
       <div className="mono-label text-muted mb-6">
-        11
+        14
         <span className="ml-2">/</span>
       </div>
       <div className="bg-surface rounded-lg px-8 py-16 text-center">

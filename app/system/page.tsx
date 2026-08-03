@@ -1,16 +1,19 @@
 import type { Metadata } from "next";
-import { HeroSection } from "./sections/01-hero";
-import { TheProblemSection } from "./sections/02-the-problem";
-import { OriginSection } from "./sections/03-origin";
-import { ProofSection } from "./sections/04-proof";
-import { WhatsInsideSection } from "./sections/05-whats-inside";
-import { JulianIsInItSection } from "./sections/06-julian-is-in-it";
-import { MeasureItSection } from "./sections/07-measure-it";
-import { PriceSection } from "./sections/08-price";
-import { WhatThisIsNotSection } from "./sections/09-what-this-is-not";
-import { FAQSection } from "./sections/10-faq";
-import { FinalCTASection } from "./sections/11-final-cta";
-import { FooterSection } from "./sections/12-footer";
+import { HeroSection } from "./sections/hero";
+import { ProblemSection } from "./sections/problem";
+import { OriginSection } from "./sections/origin";
+import { ProofSection } from "./sections/proof";
+import { TestimonialsSection } from "./sections/testimonials";
+import { MethodSection } from "./sections/method";
+import { ModulesSection } from "./sections/modules";
+import { CoachSection } from "./sections/coach";
+import { MeasureSection } from "./sections/measure";
+import { AudienceSection } from "./sections/audience";
+import { OfferSection } from "./sections/offer";
+import { ScopeSection } from "./sections/scope";
+import { FAQSection } from "./sections/faq";
+import { FinalCtaSection } from "./sections/final-cta";
+import { FooterSection } from "./sections/footer";
 
 export const metadata: Metadata = {
   title: "Julian Wood Power Hitting — The Power Hitting System",
@@ -49,16 +52,19 @@ export default function SystemPage() {
     <main className="bg-bg text-ink font-display">
       <div className="mx-auto max-w-[720px] px-4 py-16">
         <HeroSection />
-        <TheProblemSection />
+        <ProblemSection />
         <OriginSection />
         <ProofSection />
-        <WhatsInsideSection />
-        <JulianIsInItSection />
-        <MeasureItSection />
-        <PriceSection />
-        <WhatThisIsNotSection />
+        <TestimonialsSection />
+        <MethodSection />
+        <ModulesSection />
+        <CoachSection />
+        <MeasureSection />
+        <AudienceSection />
+        <OfferSection />
+        <ScopeSection />
         <FAQSection />
-        <FinalCTASection />
+        <FinalCtaSection />
         <FooterSection />
       </div>
     </main>

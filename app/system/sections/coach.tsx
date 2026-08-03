@@ -1,4 +1,4 @@
-export function PriceSection() {
+export function CoachSection() {
   return (
     <section className="mb-20 md:mb-32 first:mt-0 last:mb-0 scroll-mt-16">
       <div className="border-t border-line mb-6"></div>
@@ -6,7 +6,7 @@ export function PriceSection() {
         08
         <span className="ml-2">/</span>
       </div>
-      <h1 style={{ fontFamily: 'var(--font-mono)' }}>R449</h1>
+      <h2 className="mb-6">Julian is in it</h2>
     </section>
   );
 }

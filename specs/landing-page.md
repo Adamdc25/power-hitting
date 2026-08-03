@@ -32,7 +32,7 @@ Every swing loses power somewhere in the order your body fires. This shows you w
 
 One CTA. No secondary button, no "learn more" — scrolling is the secondary action and it's free.
 
-02 — The problem
+02 — Problem
 
 Diagnose the coaching, not the reader. He is not the one who got this wrong.
 
@@ -82,7 +82,28 @@ Ben Stokes · Joe Root · Jonny Bairstow · Liam Livingstone · Sam Billings · 
 
 Set the organisation names as type in Archivo. No crests, no logos, no badges.
 
-05 — What's inside
+05 — Testimonials
+
+Players who have done the work.
+
+Internationals and county professionals on what changed.
+
+Six video placeholders in a responsive grid. Each 16:9 aspect ratio.
+
+[ GET PART ONE — R449 ]
+
+06 — The Method
+
+Sequence. Load. Release.
+
+Every powerful swing does three things, in this order.
+
+01 Sequence — Force starts at the ground and reaches the hands last. Out of order, it leaks.
+02 Load — Energy stored before the ball arrives. Nothing loaded, nothing to release.
+03 Release — Stored force transferred at contact, not before it.
+
+07 — Modules
+
 [X] modules. One sequence.
 
 01 Find the leak. Where your kinetic chain breaks, and how to see it in your own swing. 02 Ground up. How force starts at the floor, not in the hands. 03 Load. Storing energy before the ball arrives. 04 The hitting zone. [one line] 05 Release. Transferring stored force at the right moment. 06 Sequence drills. [one line] 07 [title]. [one line] 08 Measure it. Putting a number on what changed.
@@ -91,7 +112,7 @@ Written notes with every module. Numbers in the mono.
 
 Fill these from the actual course. Do not publish a module list that doesn't match what's in the product — that mismatch is what the current page gets wrong with 12 steps against 8 modules.
 
-06 — Julian is in it
+08 — Coach
 
 Most online coaching is a coach who recorded something once and left.
 
@@ -101,7 +122,7 @@ A welcome from Julian. Every module taught by Julian. Written notes in his own w
 
 Not a course about his method. His method, taught by him.
 
-07 — Measure it
+09 — Measure
 
 The instrumentation section. This is what makes it a system rather than a video library.
 
@@ -111,7 +132,16 @@ Get a bat-speed or distance reading before you start. Get one after. That's the 
 
 Log yours as you go and watch the line move.
 
-08 — Price
+10 — Audience
+
+Built for players who have hit a ceiling.
+
+— The club batsman whose strike rate has stopped moving.
+— The younger player who has outgrown throwdowns and wants to hit properly.
+— The coach who wants a system to teach, not a drill to copy.
+
+11 — Offer
+
 Part One
 
 The full sequence, taught by Julian Wood. [X] modules, written notes, instant access, yours permanently.
@@ -120,13 +150,13 @@ The method comes from a programme that has sold for £500 and up with Julian's t
 
 R449
 
-[ GET PART ONE ]
+[ GET PART ONE — R449 ]
 
 Refund terms: [LINK]
 
 No struck-through price. No countdown. No "only X left."
 
-09 — What this is not
+12 — Scope
 
 Costs you a few sales. Buys you every refund you don't process, and every retailer relationship you don't damage.
 
@@ -134,7 +164,7 @@ What this is not.
 
 Not general batting coaching — one specific thing, done properly. Not a live 1-on-1 booking with Julian. Not a promise about your next innings.
 
-10 — FAQ
+13 — FAQ
 
 Do I need to be big or strong? No. Power comes from sequence, not size. Timing and leverage are what the system teaches, and they work at any build.
 
@@ -152,13 +182,14 @@ Is there a refund? [TERMS]
 
 Cut from the old FAQ: the 60-day claim, the "aged 8 to 30" range, and the bonuses that aren't in the package.
 
-11 — Final CTA
+14 — Final CTA
+
 Stop swinging harder.
 Start hitting further.
 
 [ GET PART ONE — R449 ]
 
-12 — Footer
+15 — Footer
 
 Company name and registration number. Terms · Privacy · Cookies · Refunds · Disclaimer. Contact. @jwpowerhitting.
 

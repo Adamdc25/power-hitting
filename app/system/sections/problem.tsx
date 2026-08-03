@@ -1,4 +1,4 @@
-export function TheProblemSection() {
+export function ProblemSection() {
   return (
     <section className="mb-20 md:mb-32 first:mt-0 last:mb-0 scroll-mt-16">
       <div className="border-t border-line mb-6"></div>
