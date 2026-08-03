@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { StickyNav } from "./sticky-nav";
 import { HeroSection } from "./sections/01-hero";
 import { TheProblemSection } from "./sections/02-the-problem";
 import { OriginSection } from "./sections/03-origin";
@@ -47,19 +48,42 @@ export const metadata: Metadata = {
 export default function SystemPage() {
   return (
     <main className="bg-bg text-ink font-display">
-      <div className="mx-auto max-w-[720px] px-4 py-16">
-        <HeroSection />
-        <TheProblemSection />
-        <OriginSection />
-        <ProofSection />
-        <WhatsInsideSection />
-        <JulianIsInItSection />
-        <MeasureItSection />
-        <PriceSection />
-        <WhatThisIsNotSection />
-        <FAQSection />
-        <FinalCTASection />
-        <FooterSection />
+      <StickyNav />
+      <HeroSection />
+      <div className="mx-auto max-w-[720px] px-4">
+        <div id="section-02">
+          <TheProblemSection />
+        </div>
+        <div id="section-03">
+          <OriginSection />
+        </div>
+        <div id="section-04">
+          <ProofSection />
+        </div>
+        <div id="section-05">
+          <WhatsInsideSection />
+        </div>
+        <div id="section-06">
+          <JulianIsInItSection />
+        </div>
+        <div id="section-07">
+          <MeasureItSection />
+        </div>
+        <div id="section-08">
+          <PriceSection />
+        </div>
+        <div id="section-09">
+          <WhatThisIsNotSection />
+        </div>
+        <div id="section-10">
+          <FAQSection />
+        </div>
+        <div id="section-11">
+          <FinalCTASection />
+        </div>
+        <div id="section-12">
+          <FooterSection />
+        </div>
       </div>
     </main>
   );

@@ -12,8 +12,20 @@
   --color-line-strong: #8E9297;
   --color-danger: #B45309;
 
+  --color-app-bg: #0C0D0F;
+  --color-app-surface: #16181B;
+  --color-app-text: #F4F5F7;
+  --color-app-muted: #9BA1A8;
+  --color-app-primary: #F0454E;
+  --color-app-line: #3A4046;
+
   --font-display: "Archivo", system-ui, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --font-weight-400: 400;
+  --font-weight-500: 500;
+  --font-weight-600: 600;
+  --font-weight-800: 800;
 
   --radius-sm: 2px;
   --radius: 4px;
@@ -22,6 +34,109 @@
   --shadow-overlay: 0 1px 2px rgba(0,0,0,.06);
 }
 
+.section-dark {
+  @apply bg-app-bg text-app-text;
+}
+
+.section-dark .eyebrow,
+.section-dark .meta {
+  @apply text-app-muted;
+}
+
+.section-dark .hairline {
+  @apply border-app-line;
+}
+
+.section-dark .btn-primary {
+  @apply bg-app-primary text-app-bg;
+}
+
 [class*="font-mono"] {
   font-variant-numeric: tabular-nums;
+}
+
+@layer utilities {
+  .h1 {
+    font-size: clamp(3rem, 10vw, 6rem);
+    font-weight: 800;
+    font-family: var(--font-display);
+    letter-spacing: -0.03em;
+    line-height: 0.92;
+  }
+
+  .h2 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 800;
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+    line-height: 1.05;
+  }
+
+  .h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    font-family: var(--font-display);
+  }
+
+  .lead {
+    font-size: 1.25rem;
+    line-height: 1.6;
+  }
+
+  .body {
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    max-width: 62ch;
+  }
+
+  .mono-label {
+    font-size: 0.75rem;
+    font-family: var(--font-mono);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+  }
+
+  .eyebrow {
+    font-size: 0.75rem;
+    font-family: var(--font-mono);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--color-muted);
+  }
+
+  .fade-in-up {
+    animation: fadeInUp 400ms ease-out forwards;
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .fade-in-up {
+      animation: none;
+      opacity: 1;
+    }
+  }
+
+  .stagger-children > * {
+    animation-delay: calc(var(--index, 0) * 60ms);
+  }
+
+  .image-placeholder {
+    background-color: var(--color-app-surface);
+    border: 1px solid var(--color-line);
+    border-radius: 4px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
 }

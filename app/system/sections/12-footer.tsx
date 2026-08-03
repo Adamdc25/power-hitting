@@ -1,11 +1,37 @@
+"use client";
+
+import { useEffect, useRef } from "react";
+
 export function FooterSection() {
+  const sectionRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("fade-in-up");
+        }
+      },
+      { threshold: 0.1 }
+    );
+
+    if (sectionRef.current) {
+      observer.observe(sectionRef.current);
+    }
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <section className="mb-32 first:mt-0 last:mb-0 scroll-mt-16">
-      <div className="mb-6 text-sm font-mono text-muted">
+    <section
+      ref={sectionRef}
+      className="mb-20 md:mb-32 first:mt-0 last:mb-0 scroll-mt-16 border-t border-line pt-8 md:pt-16"
+    >
+      <div className="eyebrow mb-4">
         12
         <span className="ml-2">/</span>
       </div>
-      <div className="border-t border-line pt-8 mt-16">
+      <div className="border-t border-line pt-8">
         <div className="mb-8 text-sm text-muted">
           <p className="mb-2">[COMPANY NAME]</p>
           <p>Registration: [REGISTRATION NUMBER]</p>

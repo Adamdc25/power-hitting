@@ -1,4 +1,10 @@
+"use client";
+
+import { useEffect, useRef } from "react";
+
 export function FAQSection() {
+  const sectionRef = useRef<HTMLElement>(null);
+
   const faqs = [
     {
       q: "Do I need to be big or strong?",
@@ -30,23 +36,43 @@ export function FAQSection() {
     },
   ];
 
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("fade-in-up");
+        }
+      },
+      { threshold: 0.1 }
+    );
+
+    if (sectionRef.current) {
+      observer.observe(sectionRef.current);
+    }
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <section className="mb-32 first:mt-0 last:mb-0 scroll-mt-16">
-      <div className="mb-6 text-sm font-mono text-muted">
+    <section
+      ref={sectionRef}
+      className="mb-20 md:mb-32 first:mt-0 last:mb-0 scroll-mt-16 border-t border-line pt-8 md:pt-16"
+    >
+      <div className="eyebrow mb-4">
         10
         <span className="ml-2">/</span>
       </div>
-      <h2 className="text-3xl font-600 mb-8">FAQ</h2>
+      <h2 className="h2 mb-8">FAQ</h2>
       <div className="space-y-0 divide-y divide-line">
         {faqs.map((faq, index) => (
           <details
             key={index}
-            className="py-4 first:pt-0 last:pb-0 group cursor-pointer"
+            className="py-6 first:pt-0 last:pb-0 group cursor-pointer"
           >
-            <summary className="text-base font-500 leading-relaxed list-none cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 rounded px-2 -mx-2">
+            <summary className="h3 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 rounded px-2 -mx-2">
               {faq.q}
             </summary>
-            <div className="text-base leading-relaxed text-muted mt-3">
+            <div className="body mt-3 text-muted">
               {faq.a}
             </div>
           </details>
