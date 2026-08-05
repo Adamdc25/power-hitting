@@ -34,11 +34,11 @@ export function FAQSection() {
 
   return (
     <SectionWrapper
-      number={10}
-      eyebrow="10 / Questions"
+      number={13}
+      eyebrow="13 / FAQ"
       title="FAQ"
     >
-      <div id="section-10" className="space-y-0 divide-y divide-line">
+      <div id="section-13" className="space-y-0 divide-y divide-line">
         {faqs.map((faq, index) => (
           <details
             key={index}

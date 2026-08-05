@@ -1,6 +1,6 @@
 import { SectionWrapper } from "../section-wrapper";
 
-export function WhatThisIsNotSection() {
+export function ScopeSection() {
   const exclusions = [
     "Not general batting coaching — one specific thing, done properly.",
     "Not a live 1-on-1 booking with Julian.",
@@ -9,11 +9,11 @@ export function WhatThisIsNotSection() {
 
   return (
     <SectionWrapper
-      number={9}
-      eyebrow="09 / Scope"
+      number={12}
+      eyebrow="12 / SCOPE"
       title="What this is not"
     >
-      <div id="section-09" className="space-y-4">
+      <div id="section-12" className="space-y-4">
         {exclusions.map((exclusion, index) => (
           <div key={index} className="text-base leading-relaxed">
             {exclusion}

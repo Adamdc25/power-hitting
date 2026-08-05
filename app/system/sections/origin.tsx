@@ -5,8 +5,9 @@ export function OriginSection() {
   return (
     <SectionWrapper
       number={3}
-      eyebrow="03 / Origin"
+      eyebrow="03 / ORIGIN"
       title="Where this came from."
+      isDark={true}
     >
       <div id="section-03" className="space-y-8">
         <ImagePlaceholder

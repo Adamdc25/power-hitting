@@ -7,7 +7,7 @@ interface NavLink {
   label: string;
 }
 
-const navLinks: NavLink[] = Array.from({ length: 13 }, (_, i) => ({
+const navLinks: NavLink[] = Array.from({ length: 14 }, (_, i) => ({
   number: i + 2,
   label: `${String(i + 2).padStart(2, "0")}`,
 }));

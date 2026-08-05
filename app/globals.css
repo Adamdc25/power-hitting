@@ -12,6 +12,13 @@
   --color-line-strong: #8E9297;
   --color-danger: #B45309;
 
+  --color-app-bg: #0C0D0F;
+  --color-app-surface: #16181B;
+  --color-app-text: #F4F5F7;
+  --color-app-muted: #9BA1A8;
+  --color-app-primary: #F0454E;
+  --color-app-line: #3A4046;
+
   --font-display: "Archivo", system-ui, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, monospace;
 
@@ -69,6 +76,12 @@ p {
   font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
+}
+
+/* Dark sections */
+.section-dark {
+  background-color: var(--color-app-bg);
+  color: var(--color-app-text);
 }
 
 /* Motion */

@@ -1,6 +1,6 @@
 import { SectionWrapper } from "../section-wrapper";
 
-export function WhatsInsideSection() {
+export function ModulesSection() {
   const modules = [
     "Where your power goes — The kinetic chain, and how to spot your own leak on video.",
     "Ground up — How force starts at the floor. Base, weight shift, and why the hands come last.",
@@ -12,11 +12,11 @@ export function WhatsInsideSection() {
 
   return (
     <SectionWrapper
-      number={5}
-      eyebrow="05 / Inside"
+      number={7}
+      eyebrow="07 / MODULES"
       title="Six modules. One sequence."
     >
-      <div id="section-05" className="space-y-6">
+      <div id="section-07" className="space-y-6">
         {modules.map((module, index) => (
           <div key={index} className="flex gap-6">
             <div className="mono-label text-muted flex-shrink-0 w-8">{String(index + 1).padStart(2, "0")}</div>

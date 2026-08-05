@@ -1,14 +1,14 @@
 import { SectionWrapper } from "../section-wrapper";
 import { ImagePlaceholder } from "../image-placeholder";
 
-export function JulianIsInItSection() {
+export function CoachSection() {
   return (
     <SectionWrapper
-      number={6}
-      eyebrow="06 / Coach"
+      number={8}
+      eyebrow="08 / COACH"
       title="He teaches it himself."
     >
-      <div id="section-06" className="space-y-8">
+      <div id="section-08" className="space-y-8">
         <ImagePlaceholder
           label="Julian teaching"
           width={1200}

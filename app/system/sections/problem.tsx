@@ -1,10 +1,10 @@
 import { SectionWrapper } from "../section-wrapper";
 
-export function TheProblemSection() {
+export function ProblemSection() {
   return (
     <SectionWrapper
       number={2}
-      eyebrow="02 / The problem"
+      eyebrow="02 / PROBLEM"
       title="You were never taught the sequence."
     >
       <div id="section-02" className="space-y-4 text-base leading-relaxed">
