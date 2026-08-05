@@ -33,7 +33,7 @@ export function HeroSection() {
               Every swing loses power somewhere in the order your body fires. This shows you where yours goes, and how to stop it.
             </p>
             <button className="mb-4 inline-block rounded px-6 py-3 bg-primary text-primary-fg font-600 hover:opacity-90 transition-opacity">
-              GET PART ONE — R449
+              Get the System — R1499
             </button>
             <div className="mono-label text-muted">
               6 MODULES · ONLINE · INSTANT ACCESS

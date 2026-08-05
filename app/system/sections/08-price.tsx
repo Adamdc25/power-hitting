@@ -5,7 +5,7 @@ export function PriceSection() {
     <SectionWrapper
       number={8}
       eyebrow="08 / Price"
-      title="Part One"
+      title=""
     >
       <div className="space-y-8">
         <div className="space-y-4 text-base leading-relaxed">
@@ -16,9 +16,9 @@ export function PriceSection() {
             The method comes from a programme that has sold for £500 and up with Julian's time attached. This is the method without the 1:1.
           </p>
         </div>
-        <div className="font-mono text-5xl font-600">R449</div>
+        <div className="font-mono text-5xl font-600">R1499</div>
         <button className="inline-block rounded px-6 py-3 bg-primary text-primary-fg font-600 hover:opacity-90 transition-opacity">
-          GET PART ONE
+          Get the System — R1499
         </button>
         <div className="text-sm text-base">
           Full refund within 30 days, no reason required.{' '}
