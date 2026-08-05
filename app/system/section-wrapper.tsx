@@ -17,9 +17,9 @@ export function SectionWrapper({ number, eyebrow, title, lead, children, isDark 
 
   return (
     <Motion>
-      <section className={`${bgClass} w-screen -mx-[50vw] left-[50%] relative px-[50vw] right-[50%]`}>
-        <div className="max-w-full px-4 sm:px-6">
-          <div className={`pt-20 sm:pt-32 pb-20 sm:pb-32 max-w-[720px] mx-auto ${textColorClass}`}>
+      <section className={`${bgClass} py-20 md:py-32`}>
+        <div className="max-w-[720px] mx-auto px-4 sm:px-6">
+          <div className={textColorClass}>
             <div className={`border-t ${borderColorClass} mb-3`}></div>
             <div className={`mono-label ${labelColorClass} mb-4`}>{eyebrow}</div>
             <h2 className="mb-4">{title}</h2>
