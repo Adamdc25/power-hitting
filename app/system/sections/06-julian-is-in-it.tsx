@@ -8,7 +8,7 @@ export function JulianIsInItSection() {
       eyebrow="06 / Coach"
       title="He teaches it himself."
     >
-      <div id="section-06" className="space-y-8">
+      <div className="space-y-8">
         <ImagePlaceholder
           label="Julian teaching"
           width={1200}

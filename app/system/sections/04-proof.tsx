@@ -8,7 +8,7 @@ export function ProofSection() {
       eyebrow="04 / Proof"
       title="Proof"
     >
-      <div id="section-04" className="space-y-8">
+      <div className="space-y-8">
         <div className="flex gap-6 items-start">
           <ImagePlaceholder
             label="Andy Flower"

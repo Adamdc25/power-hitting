@@ -26,9 +26,9 @@ POWER IS A SEQUENCE.
 
 Every swing loses power somewhere in the order your body fires. This shows you where yours goes, and how to stop it.
 
-[ GET PART ONE — R449 ]
+[ Get the System — R1499 ]
 
-[X] MODULES · ONLINE · INSTANT ACCESS
+6 MODULES · ONLINE · INSTANT ACCESS
 
 One CTA. No secondary button, no "learn more" — scrolling is the secondary action and it's free.
 
@@ -112,15 +112,14 @@ Get a bat-speed or distance reading before you start. Get one after. That's the 
 Log yours as you go and watch the line move.
 
 08 — Price
-Part One
 
-The full sequence, taught by Julian Wood. [X] modules, written notes, instant access, yours permanently.
+The full sequence, taught by Julian Wood. 6 modules, written notes, instant access, yours permanently.
 
 The method comes from a programme that has sold for £500 and up with Julian's time attached. This is the method without the 1:1.
 
-R449
+R1499
 
-[ GET PART ONE ]
+[ Get the System — R1499 ]
 
 Refund terms: [LINK]
 
@@ -153,10 +152,15 @@ Is there a refund? [TERMS]
 Cut from the old FAQ: the 60-day claim, the "aged 8 to 30" range, and the bonuses that aren't in the package.
 
 11 — Final CTA
-Stop swinging harder.
-Start hitting further.
+The Power Hitting System
 
-[ GET PART ONE — R449 ]
+The full sequence, taught by Julian Wood. Six modules, written notes, instant access, yours permanently.
+
+The method comes from a programme that has sold for £500 and up with Julian's time attached. This is the method without the 1:1.
+
+R1499
+
+[ Get the System — R1499 ]
 
 12 — Footer
 

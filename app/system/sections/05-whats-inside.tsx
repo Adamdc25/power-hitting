@@ -16,7 +16,7 @@ export function WhatsInsideSection() {
       eyebrow="05 / Inside"
       title="Six modules. One sequence."
     >
-      <div id="section-05" className="space-y-6">
+      <div className="space-y-6">
         {modules.map((module, index) => (
           <div key={index} className="flex gap-6">
             <div className="mono-label text-muted flex-shrink-0 w-8">{String(index + 1).padStart(2, "0")}</div>
