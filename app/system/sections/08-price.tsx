@@ -7,7 +7,7 @@ export function PriceSection() {
       eyebrow="08 / Price"
       title="Part One"
     >
-      <div id="section-08" className="space-y-8">
+      <div className="space-y-8">
         <div className="space-y-4 text-base leading-relaxed">
           <p>
             The full sequence, taught by Julian Wood. 6 modules, written notes, instant access, yours permanently.

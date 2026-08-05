@@ -38,7 +38,7 @@ export function FAQSection() {
       eyebrow="10 / Questions"
       title="FAQ"
     >
-      <div id="section-10" className="space-y-0 divide-y divide-line">
+      <div className="space-y-0 divide-y divide-line">
         {faqs.map((faq, index) => (
           <details
             key={index}

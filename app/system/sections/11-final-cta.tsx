@@ -7,7 +7,7 @@ export function FinalCTASection() {
       eyebrow="11 / Order"
       title="Stop swinging harder. Start hitting further."
     >
-      <div id="section-11" className="space-y-8 text-center">
+      <div className="space-y-8 text-center">
         <div className="font-mono" style={{ fontSize: "clamp(3rem, 10vw, 6rem)", fontWeight: 800, letterSpacing: "-0.03em", lineHeight: 0.92 }}>
           R449
         </div>
