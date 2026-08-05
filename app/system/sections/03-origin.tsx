@@ -8,7 +8,7 @@ export function OriginSection() {
       eyebrow="03 / Origin"
       title="Where this came from."
     >
-      <div id="section-03" className="space-y-8">
+      <div className="space-y-8">
         <ImagePlaceholder
           label="Julian Wood with Scott Coolbaugh"
           width={1600}

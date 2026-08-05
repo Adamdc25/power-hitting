@@ -7,7 +7,7 @@ export function TheProblemSection() {
       eyebrow="02 / The problem"
       title="You were never taught the sequence."
     >
-      <div id="section-02" className="space-y-4 text-base leading-relaxed">
+      <div className="space-y-4 text-base leading-relaxed">
         <p>
           Cricket coaching has always been about the hands. Watch the ball. Keep your shape. Play straight. All of it useful, none of it about generating force.
         </p>

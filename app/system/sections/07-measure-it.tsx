@@ -7,7 +7,7 @@ export function MeasureItSection() {
       eyebrow="07 / Measure"
       title="Put a number on it."
     >
-      <div id="section-07" className="space-y-0 divide-y divide-line">
+      <div className="space-y-0 divide-y divide-line">
         <div className="flex gap-6 py-6 first:pt-0 last:pb-0">
           <div className="mono-label text-muted flex-shrink-0 w-12">01</div>
           <p className="text-base leading-relaxed">
